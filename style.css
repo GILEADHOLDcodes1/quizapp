@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #06217c;
+}
+
+.category-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.category-section a button{
+    background-color: blue;
+    color: white;
+    width: 250px;
+    padding: 30px 70px;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.container h2{
+    font-size: 45px;
+    padding-bottom: 100px;
+    color: white;
+}
+
+.container p{
+    margin-top: 250px;
+    font-size: 35px;
+    color: white;
+}
